@@ -1,0 +1,235 @@
+{
+  "extraction": {
+    "route": "ocr",
+    "title_block": {
+      "customer": "ORBITA SPACE",
+      "title": "COVER PLATE",
+      "rev": "A",
+      "sheet": "Tn",
+      "dwg_no": "D45263",
+      "part_no": "OS-4318-38",
+      "finish": "CHROMATE CONVERSION MIL-DTL-5541",
+      "material": "AL 7075-T6",
+      "date": "26/09/2026",
+      "drawn": "L CHEN",
+      "units": "MM",
+      "scale": "1:1"
+    },
+    "title_block_conf": {
+      "customer": 94.0,
+      "title": 96.0,
+      "rev": 96.0,
+      "sheet": 56.0,
+      "dwg_no": 92.0,
+      "part_no": 90.0,
+      "finish": 91.7,
+      "material": 91.0,
+      "date": 96.0,
+      "drawn": 93.0,
+      "units": 95.0,
+      "scale": 93.0
+    },
+    "general_tolerance": {
+      "raw": [
+        "X.X ±0.1",
+        "X.XX ±0.05",
+        "ANGLES ±0.5°"
+      ],
+      "by_decimals": {
+        "1": 0.1,
+        "2": 0.05
+      },
+      "angle": 0.5
+    },
+    "dimensions": [
+      {
+        "kind": "linear",
+        "nominal": 155.38,
+        "tol_plus": 0.0,
+        "tol_minus": -0.1,
+        "count": 1,
+        "pitch": null,
+        "suffix": null,
+        "raw": "1 55.38 +0/-0.1",
+        "conf": 93.0,
+        "tol_source": "explicit",
+        "corrections": [
+          "joined split number"
+        ],
+        "band": 0.1
+      },
+      {
+        "kind": "linear",
+        "nominal": 77.86,
+        "tol_plus": 0.1,
+        "tol_minus": -0.0,
+        "count": 1,
+        "pitch": null,
+        "suffix": null,
+        "raw": "7 7.86 +0.1/- 0",
+        "conf": 94.25,
+        "tol_source": "explicit",
+        "corrections": [
+          "joined split number"
+        ],
+        "band": 0.1
+      },
+      {
+        "kind": "linear",
+        "nominal": 180.06,
+        "tol_plus": 0.01,
+        "tol_minus": -0.01,
+        "count": 1,
+        "pitch": null,
+        "suffix": null,
+        "raw": "1 80.06 +0.01",
+        "conf": 92.0,
+        "tol_source": "explicit",
+        "corrections": [
+          "joined split number",
+          "+→±"
+        ],
+        "band": 0.02
+      },
+      {
+        "kind": "diameter",
+        "nominal": 12.0,
+        "tol_plus": 0.1,
+        "tol_minus": -0.1,
+        "count": 2,
+        "pitch": null,
+        "suffix": "THRU",
+        "raw": "2X 012.0 THRU",
+        "conf": 77.0,
+        "tol_source": "general",
+        "corrections": [
+          "inferred Ø from hole callout"
+        ],
+        "band": 0.2
+      },
+      {
+        "kind": "diameter",
+        "nominal": 4.2,
+        "tol_plus": 0.1,
+        "tol_minus": -0.1,
+        "count": 6,
+        "pitch": null,
+        "suffix": "THRU",
+        "raw": "ee 6X 04.2 THRU",
+        "conf": 67.0,
+        "tol_source": "general",
+        "corrections": [
+          "ignored leader noise 'ee'",
+          "inferred Ø from hole callout"
+        ],
+        "band": 0.2
+      },
+      {
+        "kind": "linear",
+        "nominal": 66.1,
+        "tol_plus": 0.2,
+        "tol_minus": -0.2,
+        "count": 1,
+        "pitch": null,
+        "suffix": null,
+        "raw": "6 6.1 +0.2",
+        "conf": 90.66666666666667,
+        "tol_source": "explicit",
+        "corrections": [
+          "joined split number",
+          "+→±"
+        ],
+        "band": 0.4
+      },
+      {
+        "kind": "radius",
+        "nominal": 0.5,
+        "tol_plus": 0.1,
+        "tol_minus": -0.1,
+        "count": 1,
+        "pitch": null,
+        "suffix": "TYP",
+        "raw": "ROS TYP",
+        "conf": 55.0,
+        "tol_source": "general",
+        "corrections": [
+          "letters/decimal in number repaired"
+        ],
+        "band": 0.2
+      }
+    ],
+    "surface_finish_ra": [
+      3.2
+    ],
+    "notes": [
+      "BREAK ALL SHARP EDGES 0.2 MAX",
+      "REMOVE ALL BURRS",
+      "MATERIAL CERTIFICATES REQUIRED WITH DELIVERY"
+    ],
+    "unparsed": [
+      "QO O"
+    ]
+  },
+  "checklist": {
+    "part": {
+      "title": "COVER PLATE",
+      "part_no": "OS-4318-38",
+      "dwg_no": "D45263",
+      "rev": "A",
+      "customer": "ORBITA SPACE"
+    },
+    "material": {
+      "spec": "AL 7075-T6",
+      "family": "Aluminium alloy",
+      "machinability": "easy"
+    },
+    "finish": "CHROMATE CONVERSION MIL-DTL-5541",
+    "features": {
+      "dimensions": 7,
+      "holes": 8,
+      "threads": [],
+      "radii": 1,
+      "surface_finish_ra": [
+        3.2
+      ]
+    },
+    "tolerances": {
+      "tightest": "180.06 ±0.01",
+      "tightest_band_mm": 0.02,
+      "tight_count": 1,
+      "process_implication": "Grinding, reaming or honing likely; CMM or air-gauge inspection",
+      "tight_features": [
+        "180.06 ±0.01"
+      ]
+    },
+    "surface_finish_implication": "Standard machining",
+    "special_processes": [
+      "Chemical conversion coating"
+    ],
+    "quality_requirements": [
+      "Material certificates",
+      "Deburr / edge break"
+    ],
+    "inspection": [
+      "CMM programme for 1 tight-tolerance feature(s)"
+    ],
+    "complexity": {
+      "score": 16.0,
+      "level": "Low"
+    },
+    "questions_for_customer": [
+      "Confirm order quantity, batch sizes and required delivery date."
+    ],
+    "needs_review": [
+      "Dimension '1 55.38 +0/-0.1' read as 155.38 +0/-0.1 (joined split number)",
+      "Dimension '7 7.86 +0.1/- 0' read as 77.86 +0.1/-0 (joined split number)",
+      "Dimension '1 80.06 +0.01' read as 180.06 ±0.01 (joined split number, +→±)",
+      "Dimension '2X 012.0 THRU' read as 2X Ø12 ±0.1 (general) (inferred Ø from hole callout)",
+      "Dimension 'ee 6X 04.2 THRU' read as 6X Ø4.2 ±0.1 (general) (ignored leader noise 'ee', inferred Ø from hole callout)",
+      "Dimension '6 6.1 +0.2' read as 66.1 ±0.2 (joined split number, +→±)",
+      "Dimension 'ROS TYP' read as R0.5 ±0.1 (general) (letters/decimal in number repaired)",
+      "Title block sheet 'Tn' (OCR confidence 56%)",
+      "Drawing was read by OCR: check all values against the drawing before releasing the quote."
+    ]
+  }
+}

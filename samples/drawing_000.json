@@ -1,0 +1,106 @@
+{
+  "id": "drawing_000",
+  "title_block": {
+    "title": "ACTUATOR LUG",
+    "customer": "BLUESKY SYSTEMS",
+    "part_no": "OS-9975-94",
+    "dwg_no": "D74343",
+    "rev": "E",
+    "material": "AISI 316L",
+    "finish": "PASSIVATE AMS 2700",
+    "scale": "1:1",
+    "units": "MM",
+    "drawn": "J SMITH",
+    "date": "20/02/2026"
+  },
+  "general_tolerance": [
+    "X.X \u00b10.1",
+    "X.XX \u00b10.05",
+    "ANGLES \u00b10.5\u00b0"
+  ],
+  "dimensions": [
+    {
+      "kind": "linear",
+      "nominal": 14.39,
+      "tol_plus": 0.2,
+      "tol_minus": -0.1,
+      "count": 1,
+      "pitch": null,
+      "text": "14.39 +0.2/-0.1"
+    },
+    {
+      "kind": "linear",
+      "nominal": 55.73,
+      "tol_plus": null,
+      "tol_minus": null,
+      "count": 1,
+      "pitch": null,
+      "text": "55.73"
+    },
+    {
+      "kind": "linear",
+      "nominal": 179.47,
+      "tol_plus": 0.1,
+      "tol_minus": -0.0,
+      "count": 1,
+      "pitch": null,
+      "text": "179.47 +0.1/-0"
+    },
+    {
+      "kind": "linear",
+      "nominal": 30.65,
+      "tol_plus": 0.05,
+      "tol_minus": -0.05,
+      "count": 1,
+      "pitch": null,
+      "text": "30.65 \u00b10.05"
+    },
+    {
+      "kind": "diameter",
+      "nominal": 8.0,
+      "tol_plus": 0.025,
+      "tol_minus": 0.0,
+      "count": 2,
+      "pitch": null,
+      "text": "2X \u00d88.00 +0.025/-0"
+    },
+    {
+      "kind": "diameter",
+      "nominal": 16.0,
+      "tol_plus": 0.05,
+      "tol_minus": 0.0,
+      "count": 4,
+      "pitch": null,
+      "text": "4X \u00d816.00 +0.05/-0"
+    },
+    {
+      "kind": "radius",
+      "nominal": 3.0,
+      "tol_plus": null,
+      "tol_minus": null,
+      "count": 1,
+      "pitch": null,
+      "text": "R3"
+    },
+    {
+      "kind": "radius",
+      "nominal": 3.0,
+      "tol_plus": null,
+      "tol_minus": null,
+      "count": 1,
+      "pitch": null,
+      "text": "R3"
+    }
+  ],
+  "surface_finish_ra": [
+    0.4
+  ],
+  "notes": [
+    "CERTIFICATE OF CONFORMITY REQUIRED",
+    "MATERIAL CERTIFICATES REQUIRED WITH DELIVERY",
+    "PART MARK WITH PART NO AND REV",
+    "FIRST ARTICLE INSPECTION TO AS9102 REQUIRED",
+    "REMOVE ALL BURRS",
+    "SHOT PEEN TO AMS 2430"
+  ]
+}

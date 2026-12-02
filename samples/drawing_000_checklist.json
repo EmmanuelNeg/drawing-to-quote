@@ -1,0 +1,230 @@
+{
+  "extraction": {
+    "route": "vector",
+    "title_block": {
+      "title": "ACTUATOR LUG",
+      "customer": "BLUESKY SYSTEMS",
+      "part_no": "OS-9975-94",
+      "dwg_no": "D74343",
+      "rev": "E",
+      "sheet": "1 OF 1",
+      "material": "AISI 316L",
+      "finish": "PASSIVATE AMS 2700",
+      "scale": "1:1",
+      "units": "MM",
+      "drawn": "J SMITH",
+      "date": "20/02/2026"
+    },
+    "title_block_conf": {
+      "title": 100.0,
+      "customer": 100.0,
+      "part_no": 100.0,
+      "dwg_no": 100.0,
+      "rev": 100.0,
+      "sheet": 100.0,
+      "material": 100.0,
+      "finish": 100.0,
+      "scale": 100.0,
+      "units": 100.0,
+      "drawn": 100.0,
+      "date": 100.0
+    },
+    "general_tolerance": {
+      "raw": [
+        "X.X ±0.1",
+        "X.XX ±0.05",
+        "ANGLES ±0.5°"
+      ],
+      "by_decimals": {
+        "1": 0.1,
+        "2": 0.05
+      },
+      "angle": 0.5
+    },
+    "dimensions": [
+      {
+        "kind": "linear",
+        "nominal": 14.39,
+        "tol_plus": 0.2,
+        "tol_minus": -0.1,
+        "count": 1,
+        "pitch": null,
+        "suffix": null,
+        "raw": "14.39 +0.2/-0.1",
+        "conf": 100.0,
+        "tol_source": "explicit",
+        "corrections": [],
+        "band": 0.3
+      },
+      {
+        "kind": "linear",
+        "nominal": 55.73,
+        "tol_plus": 0.05,
+        "tol_minus": -0.05,
+        "count": 1,
+        "pitch": null,
+        "suffix": null,
+        "raw": "55.73",
+        "conf": 100.0,
+        "tol_source": "general",
+        "corrections": [],
+        "band": 0.1
+      },
+      {
+        "kind": "linear",
+        "nominal": 179.47,
+        "tol_plus": 0.1,
+        "tol_minus": -0.0,
+        "count": 1,
+        "pitch": null,
+        "suffix": null,
+        "raw": "179.47 +0.1/-0",
+        "conf": 100.0,
+        "tol_source": "explicit",
+        "corrections": [],
+        "band": 0.1
+      },
+      {
+        "kind": "linear",
+        "nominal": 30.65,
+        "tol_plus": 0.05,
+        "tol_minus": -0.05,
+        "count": 1,
+        "pitch": null,
+        "suffix": null,
+        "raw": "30.65 ±0.05",
+        "conf": 100.0,
+        "tol_source": "explicit",
+        "corrections": [],
+        "band": 0.1
+      },
+      {
+        "kind": "diameter",
+        "nominal": 8.0,
+        "tol_plus": 0.025,
+        "tol_minus": -0.0,
+        "count": 2,
+        "pitch": null,
+        "suffix": null,
+        "raw": "2X Ø8.00 +0.025/-0",
+        "conf": 100.0,
+        "tol_source": "explicit",
+        "corrections": [],
+        "band": 0.025
+      },
+      {
+        "kind": "diameter",
+        "nominal": 16.0,
+        "tol_plus": 0.05,
+        "tol_minus": -0.0,
+        "count": 4,
+        "pitch": null,
+        "suffix": null,
+        "raw": "4X Ø16.00 +0.05/-0",
+        "conf": 100.0,
+        "tol_source": "explicit",
+        "corrections": [],
+        "band": 0.05
+      },
+      {
+        "kind": "radius",
+        "nominal": 3.0,
+        "tol_plus": 0.1,
+        "tol_minus": -0.1,
+        "count": 1,
+        "pitch": null,
+        "suffix": null,
+        "raw": "R3",
+        "conf": 100.0,
+        "tol_source": "general",
+        "corrections": [],
+        "band": 0.2
+      },
+      {
+        "kind": "radius",
+        "nominal": 3.0,
+        "tol_plus": 0.1,
+        "tol_minus": -0.1,
+        "count": 1,
+        "pitch": null,
+        "suffix": null,
+        "raw": "R3",
+        "conf": 100.0,
+        "tol_source": "general",
+        "corrections": [],
+        "band": 0.2
+      }
+    ],
+    "surface_finish_ra": [
+      0.4
+    ],
+    "notes": [
+      "CERTIFICATE OF CONFORMITY REQUIRED",
+      "MATERIAL CERTIFICATES REQUIRED WITH DELIVERY",
+      "PART MARK WITH PART NO AND REV",
+      "FIRST ARTICLE INSPECTION TO AS9102 REQUIRED",
+      "REMOVE ALL BURRS",
+      "SHOT PEEN TO AMS 2430"
+    ],
+    "unparsed": []
+  },
+  "checklist": {
+    "part": {
+      "title": "ACTUATOR LUG",
+      "part_no": "OS-9975-94",
+      "dwg_no": "D74343",
+      "rev": "E",
+      "customer": "BLUESKY SYSTEMS"
+    },
+    "material": {
+      "spec": "AISI 316L",
+      "family": "Austenitic stainless steel",
+      "machinability": "moderate"
+    },
+    "finish": "PASSIVATE AMS 2700",
+    "features": {
+      "dimensions": 8,
+      "holes": 6,
+      "threads": [],
+      "radii": 2,
+      "surface_finish_ra": [
+        0.4
+      ]
+    },
+    "tolerances": {
+      "tightest": "2X Ø8 +0.025/-0",
+      "tightest_band_mm": 0.025,
+      "tight_count": 2,
+      "process_implication": "Precision CNC finishing pass; CMM or bore-gauge inspection",
+      "tight_features": [
+        "2X Ø8 +0.025/-0",
+        "4X Ø16 +0.05/-0"
+      ]
+    },
+    "surface_finish_implication": "Lapping, polishing or fine grinding",
+    "special_processes": [
+      "Passivation",
+      "Shot peening"
+    ],
+    "quality_requirements": [
+      "First article inspection (AS9102)",
+      "Material certificates",
+      "Certificate of conformity",
+      "Part marking",
+      "Deburr / edge break"
+    ],
+    "inspection": [
+      "CMM programme for 2 tight-tolerance feature(s)",
+      "AS9102 first article inspection report (balloon drawing, forms 1-3)"
+    ],
+    "complexity": {
+      "score": 24.0,
+      "level": "Medium"
+    },
+    "questions_for_customer": [
+      "Confirm order quantity, batch sizes and required delivery date.",
+      "Special processes are called up: confirm whether customer-approved (e.g. Nadcap) suppliers are mandated."
+    ],
+    "needs_review": []
+  }
+}

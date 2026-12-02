@@ -1,0 +1,50 @@
+[
+  {
+    "drawings": 40,
+    "dim_precision": 1.0,
+    "dim_recall": 1.0,
+    "dim_f1": 1.0,
+    "dim_recall_nominal": 1.0,
+    "notes_recall": 1.0,
+    "ra_accuracy": 1.0,
+    "title_block_accuracy": {
+      "title": 1.0,
+      "customer": 1.0,
+      "part_no": 1.0,
+      "dwg_no": 1.0,
+      "rev": 1.0,
+      "material": 1.0,
+      "finish": 1.0,
+      "scale": 1.0,
+      "units": 1.0,
+      "date": 1.0
+    },
+    "title_block_mean": 1.0,
+    "route": "vector",
+    "seconds_per_drawing": 0.11583585143089295
+  },
+  {
+    "drawings": 40,
+    "dim_precision": 0.8307692307692308,
+    "dim_recall": 0.6585365853658537,
+    "dim_f1": 0.7346938775510204,
+    "dim_recall_nominal": 0.6951219512195121,
+    "notes_recall": 1.0,
+    "ra_accuracy": 1.0,
+    "title_block_accuracy": {
+      "title": 1.0,
+      "customer": 1.0,
+      "part_no": 1.0,
+      "dwg_no": 0.975,
+      "rev": 0.95,
+      "material": 0.925,
+      "finish": 0.8,
+      "scale": 0.9,
+      "units": 0.775,
+      "date": 1.0
+    },
+    "title_block_mean": 0.9324999999999999,
+    "route": "scan",
+    "seconds_per_drawing": 13.950611859560013
+  }
+]
