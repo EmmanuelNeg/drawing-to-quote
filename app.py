@@ -15,13 +15,12 @@ from drawing_to_quote import ingest, parse, quote, report
 
 st.set_page_config(page_title="Drawing to Quote", layout="wide")
 st.title("Drawing to Quote")
-st.caption("Reads an engineering drawing (vector PDF, scanned PDF or image) and builds a technical quote checklist. "
-           "Every value keeps its source text and confidence so it can be checked.")
+st.caption("Reads an engineering drawing (vector & scanned PDF or image) and builds a technical quote checklist. ")
 
 up = st.file_uploader("Drawing", type=["pdf", "png", "jpg", "jpeg", "tif", "tiff"])
 force_ocr = st.checkbox("Force OCR (ignore any PDF text layer)")
 if not up:
-    st.info("Upload a drawing to start. Sample drawings are in data/synthetic.")
+    st.info("Upload a drawing to start.")
     st.stop()
 
 with tempfile.TemporaryDirectory() as tmp:
